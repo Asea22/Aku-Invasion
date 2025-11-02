@@ -1,0 +1,9 @@
+[project]
+name = "alien_invasion"
+version = "0.1.0"
+
+[tool.pybag]
+#Your entry point, the one to python locally
+entrypoint = "main.py"
+#Files and folders to include in the web bundle
+files = ["*.py", "images/**", "fonts/**", "sounds/**"]
